@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="color-scheme" content="dark" />
+    <title>SwarmGrid · Crossing review</title>
+    <link rel="icon" href="/static/mark.svg" />
+    <link rel="stylesheet" href="/static/app.css" />
+    <script src="/static/app.js" type="module"></script>
+  </head>
+  <body>
+    <header id="top">
+      <div class="brand"><img alt="" width="31" height="31" src="/static/mark.svg" />SwarmGrid</div>
+      <nav aria-label="Workspace">
+        <button data-tab="review"><i data-icon="layers"></i>Review</button>
+        <button data-tab="recordings"><i data-icon="film"></i>Recordings</button>
+        <button data-tab="insights"><i data-icon="chart"></i>Insights</button>
+      </nav>
+      <div class="tools">
+        <select id="source" aria-label="Footage source">
+          <option value="synthetic">Synthetic demo</option>
+          <option value="replay">Imported video</option>
+          <option value="capture">Camera capture</option>
+        </select>
+        <button class="bright" id="import">
+          <i data-icon="plus"></i>Import<span class="wide"> video</span>
+        </button>
+      </div>
+    </header>
+    <main id="app"><p class="initial">Opening local workspace…</p></main>
+    <dialog id="modal"></dialog>
+    <div id="notice" hidden role="status"></div>
+  </body>
+</html>

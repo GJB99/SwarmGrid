@@ -1,0 +1,7 @@
+* text=auto
+*.cmd text eol=crlf
+*.json text eol=lf
+*.mp4 binary
+*.gz binary
+*.pt binary
+*.png binary

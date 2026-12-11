@@ -1,0 +1,7 @@
+{
+  "criterion": "Peak validation mAP50-95 on the unchanged 50-frame split",
+  "original": 0.88918,
+  "candidate": 0.9217,
+  "choice": "candidate",
+  "sha256": "f1aef6ba7297173d78c456f52b102f3bdf6f2d33d13a5cb9755afab59040c806"
+}

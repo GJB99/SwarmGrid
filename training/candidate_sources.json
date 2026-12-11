@@ -1,0 +1,184 @@
+{
+  "clips": [
+    {
+      "source": "https://huggingface.co/datasets/nvidia/PhysicalAI-WorldModel-Synthetic-Warehouse-Operations-Scenes/resolve/d5b88d3abcf659f304a107f4336b71b4e2159133/artifacts/forklift_human_nearmiss/nearmiss-artifacts-00004.tar",
+      "run": "95d7697894d89afbfcdb_01ef74f98b72cc506daf_run_10_seed_618522198",
+      "camera": "eye_01",
+      "split": "train",
+      "members": {
+        "00004-eye_01.jsonl": {
+          "start": 1100578304,
+          "bytes": 1624625,
+          "sha256": "1bb2cb7b1696be9e7c60c18bb73395c9e3650e66a3e2e7117fac1b4a4aa7577f"
+        },
+        "00004-eye_01.mp4": {
+          "start": 1102203904,
+          "bytes": 15513770,
+          "sha256": "a7abff875b40268c3d9ae2d30aff923a4b227125ed305e14d964edd66126fb51"
+        }
+      }
+    },
+    {
+      "source": "https://huggingface.co/datasets/nvidia/PhysicalAI-WorldModel-Synthetic-Warehouse-Operations-Scenes/resolve/d5b88d3abcf659f304a107f4336b71b4e2159133/artifacts/forklift_human_nearmiss/nearmiss-artifacts-00004.tar",
+      "run": "95d7697894d89afbfcdb_01ef74f98b72cc506daf_run_10_seed_618522198",
+      "camera": "ceiling_01",
+      "split": "train",
+      "members": {
+        "00004-ceiling_01.jsonl": {
+          "start": 287501824,
+          "bytes": 2234508,
+          "sha256": "d0da1bcb15607ee1d87cefe751c791c60c6bdd3d6870f8f980e8be47df7e1a29"
+        },
+        "00004-ceiling_01.mp4": {
+          "start": 289737216,
+          "bytes": 16273662,
+          "sha256": "1cfca1c27c74962dff047a134c1681689da7fdce962c1d37bbf9cb49ca536ebe"
+        }
+      }
+    },
+    {
+      "source": "https://huggingface.co/datasets/nvidia/PhysicalAI-WorldModel-Synthetic-Warehouse-Operations-Scenes/resolve/d5b88d3abcf659f304a107f4336b71b4e2159133/artifacts/forklift_human_nearmiss/nearmiss-artifacts-00005.tar",
+      "run": "e95461855d3464a1c027_027324c52d159ed93f1d_run_3_seed_1515015089",
+      "camera": "eye_01",
+      "split": "train",
+      "members": {
+        "00005-eye_01.jsonl": {
+          "start": 1114607104,
+          "bytes": 1621487,
+          "sha256": "1c6caa434c39e2d1044a9c8487239d7d2acb88030f42a8da7fdeda62e5cd3c6f"
+        },
+        "00005-eye_01.mp4": {
+          "start": 1116229120,
+          "bytes": 15732411,
+          "sha256": "99c2e879e9967ab20170b5e83594243eb80bfe6a6c5f1819e1321b6e2a61afda"
+        }
+      }
+    },
+    {
+      "source": "https://huggingface.co/datasets/nvidia/PhysicalAI-WorldModel-Synthetic-Warehouse-Operations-Scenes/resolve/d5b88d3abcf659f304a107f4336b71b4e2159133/artifacts/forklift_human_nearmiss/nearmiss-artifacts-00005.tar",
+      "run": "e95461855d3464a1c027_027324c52d159ed93f1d_run_3_seed_1515015089",
+      "camera": "ceiling_01",
+      "split": "train",
+      "members": {
+        "00005-ceiling_01.jsonl": {
+          "start": 291871232,
+          "bytes": 2286726,
+          "sha256": "9e306f48169c4a6ab56b4f46686acfbd3dfc0daa94036811767eb755e428641f"
+        },
+        "00005-ceiling_01.mp4": {
+          "start": 294158848,
+          "bytes": 16801360,
+          "sha256": "a78161e9d0895dcf59f5c479adb3542f6f87ccfcd2e71a6ad76a15bb1187be81"
+        }
+      }
+    },
+    {
+      "source": "https://huggingface.co/datasets/nvidia/PhysicalAI-WorldModel-Synthetic-Warehouse-Operations-Scenes/resolve/d5b88d3abcf659f304a107f4336b71b4e2159133/artifacts/forklift_human_nearmiss/nearmiss-artifacts-00006.tar",
+      "run": "d854b69b764ad5d3b04d_036c383522ca703ef6fd_run_1_seed_83132534",
+      "camera": "eye_01",
+      "split": "train",
+      "members": {
+        "00006-eye_01.jsonl": {
+          "start": 1100091392,
+          "bytes": 1706235,
+          "sha256": "14795025b32a19af97c3f9abc5d71e7ecf9f2f81658125dcfca0b61c8439db82"
+        },
+        "00006-eye_01.mp4": {
+          "start": 1101798400,
+          "bytes": 16170892,
+          "sha256": "c8829e3f0ea3697aefbb76f4c245b2b5a02d413234baba66412a07a600b2270e"
+        }
+      }
+    },
+    {
+      "source": "https://huggingface.co/datasets/nvidia/PhysicalAI-WorldModel-Synthetic-Warehouse-Operations-Scenes/resolve/d5b88d3abcf659f304a107f4336b71b4e2159133/artifacts/forklift_human_nearmiss/nearmiss-artifacts-00006.tar",
+      "run": "d854b69b764ad5d3b04d_036c383522ca703ef6fd_run_1_seed_83132534",
+      "camera": "ceiling_01",
+      "split": "train",
+      "members": {
+        "00006-ceiling_01.jsonl": {
+          "start": 292971520,
+          "bytes": 2293489,
+          "sha256": "af270178ee85a12b2955a7b845e64d3e8c2135afca619b4431fbc86d42789d60"
+        },
+        "00006-ceiling_01.mp4": {
+          "start": 295265792,
+          "bytes": 15220410,
+          "sha256": "2d968d892301123cc640342c81db319b7a95f08fb6c5349f91f6d0e7064d6ffd"
+        }
+      }
+    },
+    {
+      "source": "https://huggingface.co/datasets/nvidia/PhysicalAI-WorldModel-Synthetic-Warehouse-Operations-Scenes/resolve/d5b88d3abcf659f304a107f4336b71b4e2159133/artifacts/forklift_human_nearmiss/nearmiss-artifacts-00007.tar",
+      "run": "53a0b9f76240c1d09ec8_03dde99492fa6570fb42_run_16_seed_1305281951",
+      "camera": "eye_01",
+      "split": "train",
+      "members": {
+        "00007-eye_01.jsonl": {
+          "start": 1106814464,
+          "bytes": 2160266,
+          "sha256": "1ca9b268cd8ebf39c26f53d74dc018096b9b6366c078cf9c9e877af32a3c56b1"
+        },
+        "00007-eye_01.mp4": {
+          "start": 1108975616,
+          "bytes": 15398108,
+          "sha256": "9359ddd7a2d9f4617b4d9f9fb76174d4d7f6b863173c2fcde7d616ded9ebd20f"
+        }
+      }
+    },
+    {
+      "source": "https://huggingface.co/datasets/nvidia/PhysicalAI-WorldModel-Synthetic-Warehouse-Operations-Scenes/resolve/d5b88d3abcf659f304a107f4336b71b4e2159133/artifacts/forklift_human_nearmiss/nearmiss-artifacts-00008.tar",
+      "run": "1347402112ea16310ade_049c83ec42a34cacaff4_run_20_seed_2118878844",
+      "camera": "eye_01",
+      "split": "train",
+      "members": {
+        "00008-eye_01.jsonl": {
+          "start": 1066537472,
+          "bytes": 1694860,
+          "sha256": "669548692b6e9345b7131fb9b04ded705ff179cd0856e3974b818a6b304f6f57"
+        },
+        "00008-eye_01.mp4": {
+          "start": 1068233216,
+          "bytes": 15501537,
+          "sha256": "a0983ab8217d56b1360277ae9075eb22ce69da0f2430c8b025b6fb1c7bd22d01"
+        }
+      }
+    },
+    {
+      "source": "https://huggingface.co/datasets/nvidia/PhysicalAI-WorldModel-Synthetic-Warehouse-Operations-Scenes/resolve/d5b88d3abcf659f304a107f4336b71b4e2159133/artifacts/forklift_human_nearmiss/nearmiss-artifacts-00011.tar",
+      "run": "34ed32477ea34b3ea4da_059b6b0837427d36a85f_run_6_seed_811801615",
+      "camera": "eye_01",
+      "split": "train",
+      "members": {
+        "00011-eye_01.jsonl": {
+          "start": 1106954752,
+          "bytes": 2114826,
+          "sha256": "b7772d5d45442588050af496199d50c05af752a763215f8519756dcb808657af"
+        },
+        "00011-eye_01.mp4": {
+          "start": 1109070336,
+          "bytes": 15874533,
+          "sha256": "1e70fcc3322e1b302bd63339a2528ed35359decefd8fc9be7ff387130fb5ed61"
+        }
+      }
+    },
+    {
+      "source": "https://huggingface.co/datasets/nvidia/PhysicalAI-WorldModel-Synthetic-Warehouse-Operations-Scenes/resolve/d5b88d3abcf659f304a107f4336b71b4e2159133/artifacts/forklift_human_nearmiss/nearmiss-artifacts-00014.tar",
+      "run": "56daeb00e764ffc52adb_081ed27cb4c69e6595a2_run_2_seed_48263299",
+      "camera": "eye_01",
+      "split": "train",
+      "members": {
+        "00014-eye_01.jsonl": {
+          "start": 1110780416,
+          "bytes": 2226803,
+          "sha256": "b08efa31793e56810c25fab10f886a0adbdd58e45b4df7f409879402de63c372"
+        },
+        "00014-eye_01.mp4": {
+          "start": 1113008128,
+          "bytes": 15617769,
+          "sha256": "1fc17f9680ad6b6e6c5d5698725cf75de8752e2d11c5a99e396e02b68a9244b3"
+        }
+      }
+    }
+  ]
+}

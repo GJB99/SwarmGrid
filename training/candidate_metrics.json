@@ -1,0 +1,221 @@
+{
+  "selection": {
+    "criterion": "Peak validation mAP50-95 on the unchanged 50-frame split",
+    "original": 0.88918,
+    "candidate": 0.9217,
+    "choice": "candidate",
+    "sha256": "f1aef6ba7297173d78c456f52b102f3bdf6f2d33d13a5cb9755afab59040c806"
+  },
+  "legend": {
+    "H": "Hit",
+    "M": "Miss",
+    "-": "No valid reference box"
+  },
+  "run": "9b3015a6e784eef73200_001e53453441935632ae_run_1_seed_1288693302",
+  "stride": 5,
+  "confidence": 0.25,
+  "minimum_iou": 0.5,
+  "imgsz": 640,
+  "fp16": true,
+  "gpu": "NVIDIA GeForce RTX 4080 Laptop GPU",
+  "models": {
+    "best": {
+      "sha256": "dff3d171463579e52c6a1f400ffbda70dd888133c3928c06f193e69e69cda20b",
+      "views": {
+        "ceiling_00": {
+          "person": {
+            "labels": 60,
+            "matches": 59,
+            "missed_segments": 1,
+            "longest_miss_samples": 1,
+            "timeline": "HHHHHHHHHHHHHHHHMHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHH",
+            "boxes": 77
+          },
+          "forklift": {
+            "labels": 60,
+            "matches": 60,
+            "missed_segments": 0,
+            "longest_miss_samples": 0,
+            "timeline": "HHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHH",
+            "boxes": 66
+          }
+        },
+        "ceiling_01": {
+          "person": {
+            "labels": 60,
+            "matches": 50,
+            "missed_segments": 2,
+            "longest_miss_samples": 9,
+            "timeline": "HHHHHHHHHHHHHHHHHMHHMMMMMMMMMHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHH",
+            "boxes": 50
+          },
+          "forklift": {
+            "labels": 60,
+            "matches": 57,
+            "missed_segments": 3,
+            "longest_miss_samples": 1,
+            "timeline": "HHMHHHHHHHHHHHMHHHHMHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHH",
+            "boxes": 59
+          }
+        },
+        "eye_00": {
+          "person": {
+            "labels": 60,
+            "matches": 60,
+            "missed_segments": 0,
+            "longest_miss_samples": 0,
+            "timeline": "HHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHH",
+            "boxes": 60
+          },
+          "forklift": {
+            "labels": 60,
+            "matches": 57,
+            "missed_segments": 1,
+            "longest_miss_samples": 3,
+            "timeline": "HHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHMMMHHHHHHHHHHHHHHHHHHHHHH",
+            "boxes": 58
+          }
+        },
+        "eye_01": {
+          "person": {
+            "labels": 25,
+            "matches": 1,
+            "missed_segments": 1,
+            "longest_miss_samples": 24,
+            "timeline": "MMMMMMMMMMMMMMMMMMMMMMMMH-----------------------------------",
+            "boxes": 2
+          },
+          "forklift": {
+            "labels": 60,
+            "matches": 47,
+            "missed_segments": 7,
+            "longest_miss_samples": 4,
+            "timeline": "MHMMMHHHHHHHHHHMHHHHHHMHHMHHMMMMHMMHHHHHHHHHHHHHHHHHHHHHHHHH",
+            "boxes": 64
+          }
+        }
+      },
+      "total": {
+        "person": {
+          "boxes": 189,
+          "matches": 170,
+          "labels": 205,
+          "missed_segments": 4,
+          "recall": 0.8293,
+          "precision": 0.8995
+        },
+        "forklift": {
+          "boxes": 247,
+          "matches": 221,
+          "labels": 240,
+          "missed_segments": 11,
+          "recall": 0.9208,
+          "precision": 0.8947
+        }
+      },
+      "prediction_ms": {
+        "p50": 18.93,
+        "p95": 24.9
+      }
+    },
+    "candidate": {
+      "sha256": "f1aef6ba7297173d78c456f52b102f3bdf6f2d33d13a5cb9755afab59040c806",
+      "views": {
+        "ceiling_00": {
+          "person": {
+            "labels": 60,
+            "matches": 60,
+            "missed_segments": 0,
+            "longest_miss_samples": 0,
+            "timeline": "HHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHH",
+            "boxes": 64
+          },
+          "forklift": {
+            "labels": 60,
+            "matches": 59,
+            "missed_segments": 1,
+            "longest_miss_samples": 1,
+            "timeline": "HHHHHHHHHHHHHHHHHHHHHHHHHHHHMHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHH",
+            "boxes": 60
+          }
+        },
+        "ceiling_01": {
+          "person": {
+            "labels": 60,
+            "matches": 52,
+            "missed_segments": 2,
+            "longest_miss_samples": 7,
+            "timeline": "HHHHHHHHHHHHHHHHHHHHMHMMMMMMMHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHH",
+            "boxes": 80
+          },
+          "forklift": {
+            "labels": 60,
+            "matches": 59,
+            "missed_segments": 1,
+            "longest_miss_samples": 1,
+            "timeline": "HHHHHHHHHHHHMHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHH",
+            "boxes": 61
+          }
+        },
+        "eye_00": {
+          "person": {
+            "labels": 60,
+            "matches": 58,
+            "missed_segments": 2,
+            "longest_miss_samples": 1,
+            "timeline": "HHHHHHHHHHHHHHHHMHHHHHHHHHHHHHHMHHHHHHHHHHHHHHHHHHHHHHHHHHHH",
+            "boxes": 79
+          },
+          "forklift": {
+            "labels": 60,
+            "matches": 60,
+            "missed_segments": 0,
+            "longest_miss_samples": 0,
+            "timeline": "HHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHH",
+            "boxes": 67
+          }
+        },
+        "eye_01": {
+          "person": {
+            "labels": 25,
+            "matches": 24,
+            "missed_segments": 1,
+            "longest_miss_samples": 1,
+            "timeline": "HHHHHHHHHHHHHHHHHHHHHHHHM-----------------------------------",
+            "boxes": 25
+          },
+          "forklift": {
+            "labels": 60,
+            "matches": 57,
+            "missed_segments": 2,
+            "longest_miss_samples": 2,
+            "timeline": "HHMMHHHHHHHHHHHHHHHHHMHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHH",
+            "boxes": 61
+          }
+        }
+      },
+      "total": {
+        "person": {
+          "boxes": 248,
+          "matches": 194,
+          "labels": 205,
+          "missed_segments": 5,
+          "recall": 0.9463,
+          "precision": 0.7823
+        },
+        "forklift": {
+          "boxes": 249,
+          "matches": 235,
+          "labels": 240,
+          "missed_segments": 4,
+          "recall": 0.9792,
+          "precision": 0.9438
+        }
+      },
+      "prediction_ms": {
+        "p50": 18.55,
+        "p95": 23.87
+      }
+    }
+  }
+}

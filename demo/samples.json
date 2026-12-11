@@ -1,0 +1,354 @@
+[
+  {
+    "name": "Loading bay",
+    "run": "c26853e0837dca932ef9_00f2bbb80d7badad0134_run_25_seed_750796930",
+    "shard": 1,
+    "source": "https://huggingface.co/datasets/nvidia/PhysicalAI-WorldModel-Synthetic-Warehouse-Operations-Scenes/resolve/d5b88d3abcf659f304a107f4336b71b4e2159133/artifacts/forklift_human_nearmiss/nearmiss-artifacts-00001.tar",
+    "cameras": {
+      "Ceiling A": {
+        "file": "run-01-ceiling_00.mp4",
+        "zone": [
+          [
+            0.27,
+            0.45
+          ],
+          [
+            0.6,
+            0.45
+          ],
+          [
+            0.6,
+            0.68
+          ],
+          [
+            0.27,
+            0.68
+          ]
+        ],
+        "original_hashes": {
+          ".mp4": "14d7b0dd8ab53529151ca49cf2c9d2e741900f077384148a017eacaa8a504f2a",
+          ".jsonl": "b152d14f104c3e342da2b08bd028a225f23d2a66754bed3d3a0213e71ceb4287"
+        },
+        "sha256": "c4aed7b39b5c30b484d6926b63a4d9576b68d23ea0988f05fc0a35f905f61347"
+      },
+      "Ceiling B": {
+        "file": "run-01-ceiling_01.mp4",
+        "zone": [
+          [
+            0.4,
+            0.42
+          ],
+          [
+            0.76,
+            0.42
+          ],
+          [
+            0.76,
+            0.68
+          ],
+          [
+            0.4,
+            0.68
+          ]
+        ],
+        "original_hashes": {
+          ".mp4": "7253378bd37e65e2ea0fdddb7728a789fa9df1e8ac14a607ea121a31ab46a7c5",
+          ".jsonl": "61ca74f130b9024b32f4ea4b0ae59be00085d1eba699058acc4e7ad3499302c4"
+        },
+        "sha256": "1f9c3a189f900c94b760bb96c649da799a93d2e2db3400f9a13ae43b55c42864"
+      }
+    }
+  },
+  {
+    "name": "Aisle junction",
+    "run": "9b3015a6e784eef73200_001e53453441935632ae_run_1_seed_1288693302",
+    "shard": 0,
+    "source": "https://huggingface.co/datasets/nvidia/PhysicalAI-WorldModel-Synthetic-Warehouse-Operations-Scenes/resolve/d5b88d3abcf659f304a107f4336b71b4e2159133/artifacts/forklift_human_nearmiss/nearmiss-artifacts-00000.tar",
+    "cameras": {
+      "Ceiling A": {
+        "file": "run-00-ceiling_00.mp4",
+        "zone": [
+          [
+            0.42,
+            0.45
+          ],
+          [
+            0.72,
+            0.45
+          ],
+          [
+            0.72,
+            0.73
+          ],
+          [
+            0.42,
+            0.73
+          ]
+        ],
+        "original_hashes": {
+          ".mp4": "e4795e873dcbdaaa4dc3d42f533052e3c1db62d1d3ef786c2c90dd4d7681330b",
+          ".jsonl": "97e6e0c251967bec25fe24c7e55134396b14e64cad46a6b9595008be52f5fbdb"
+        },
+        "sha256": "05e05ebf91739f5c885d659ae7ca884b8face8f7a61a10e2e5a7be8198d47389"
+      },
+      "Ceiling B": {
+        "file": "run-00-ceiling_01.mp4",
+        "zone": [
+          [
+            0.24,
+            0.32
+          ],
+          [
+            0.55,
+            0.32
+          ],
+          [
+            0.55,
+            0.7
+          ],
+          [
+            0.24,
+            0.7
+          ]
+        ],
+        "original_hashes": {
+          ".mp4": "d0d8cd0557c016d0992647e9e2bf6ab4d3b35ad0fcb451e2c4704edd228c64e6",
+          ".jsonl": "da2841e129a224bfc163e8e9188c47c2ec4bb45d5bb45c5052a3dac5718f7aac"
+        },
+        "sha256": "1b7a60dcb884ccc311ea39bf02040c0c948005a26769507e8fedcdc7e4fc76c0"
+      },
+      "Eye level A": {
+        "file": "run-00-eye_00.mp4",
+        "zone": [
+          [
+            0.35,
+            0.4
+          ],
+          [
+            0.6,
+            0.4
+          ],
+          [
+            0.6,
+            0.58
+          ],
+          [
+            0.35,
+            0.58
+          ]
+        ],
+        "original_hashes": {
+          ".mp4": "92a5832b4c2d8fdc41f659628ba7c3f99db9abccb2c7af80ccfe795ef8f8b78f",
+          ".jsonl": "1b39d18718ab910c586a1cbc9f2e6a1b800a3ad74bcb7ca72687b41b36cedf50"
+        },
+        "sha256": "30fcc4319f61fce85ecd6741e5f7d01e5d520620fe4d91433ccc1997dfcd7ed9"
+      },
+      "Eye level B": {
+        "file": "run-00-eye_01.mp4",
+        "zone": [
+          [
+            0.25,
+            0.43
+          ],
+          [
+            0.8,
+            0.43
+          ],
+          [
+            0.8,
+            0.89
+          ],
+          [
+            0.25,
+            0.89
+          ]
+        ],
+        "original_hashes": {
+          ".mp4": "19aa27eff31c32204db2a8a3640cc4758f2fd005af9be58ac622d74b53120773",
+          ".jsonl": "e00038fe37c24d7d844edd14a2d211a243276776570a79e3eef156a4c02888dc"
+        },
+        "sha256": "b10d14e36421ddfb9a545a66637c3707960fbafc62853d543d9c1f1cce406d7c"
+      }
+    }
+  },
+  {
+    "name": "East crossing",
+    "run": "b3904eeae9c70d1b84a0_014f5a0f9461dfae29d5_run_13_seed_587824276",
+    "shard": 2,
+    "source": "https://huggingface.co/datasets/nvidia/PhysicalAI-WorldModel-Synthetic-Warehouse-Operations-Scenes/resolve/d5b88d3abcf659f304a107f4336b71b4e2159133/artifacts/forklift_human_nearmiss/nearmiss-artifacts-00002.tar",
+    "cameras": {
+      "Ceiling A": {
+        "file": "run-02-ceiling_00.mp4",
+        "zone": [
+          [
+            0.4,
+            0.4
+          ],
+          [
+            0.67,
+            0.4
+          ],
+          [
+            0.67,
+            0.59
+          ],
+          [
+            0.4,
+            0.59
+          ]
+        ],
+        "original_hashes": {
+          ".mp4": "8edd6754abab0eed50df644289a98ddd89dd2764a8d9dbf959c3a36565e69e14",
+          ".jsonl": "7197c81f6c8e602b6de3f6c99ff7addfd77cc54d9cef9f6a76c5e3370f6a984b"
+        },
+        "sha256": "fa4eb10e1193c6bd1bec3ffc1efbf23ab97b6147fdbf59ed14b394528e957b4c"
+      },
+      "Ceiling B": {
+        "file": "run-02-ceiling_01.mp4",
+        "zone": [
+          [
+            0.22,
+            0.45
+          ],
+          [
+            0.51,
+            0.45
+          ],
+          [
+            0.51,
+            0.67
+          ],
+          [
+            0.22,
+            0.67
+          ]
+        ],
+        "original_hashes": {
+          ".mp4": "5cf95f0cdf4e9851dd449b76e7ef6655732d74bbd2bb1b2679a85694eb41c08f",
+          ".jsonl": "dad61c1c828fc9d247eb0c987f1d4f55654c2ef865d3c25a793bc62d8342df01"
+        },
+        "sha256": "b54921193fb1f6b5f44a05452a2c6dcf2be97ba07d4a05710ac2229fc3c12d2f"
+      }
+    }
+  },
+  {
+    "name": "Storage lane",
+    "run": "967baa74ac43c2644011_0729fd108949f741ded8_run_26_seed_477965812",
+    "shard": 12,
+    "source": "https://huggingface.co/datasets/nvidia/PhysicalAI-WorldModel-Synthetic-Warehouse-Operations-Scenes/resolve/d5b88d3abcf659f304a107f4336b71b4e2159133/artifacts/forklift_human_nearmiss/nearmiss-artifacts-00012.tar",
+    "cameras": {
+      "Ceiling A": {
+        "file": "run-12-ceiling_00.mp4",
+        "zone": [
+          [
+            0.35,
+            0.42
+          ],
+          [
+            0.57,
+            0.42
+          ],
+          [
+            0.57,
+            0.68
+          ],
+          [
+            0.35,
+            0.68
+          ]
+        ],
+        "original_hashes": {
+          ".mp4": "34d826840d50cc85b7a38a1aadd26f98c8d7dbb776418e39b35085ee22a69e9c",
+          ".jsonl": "431c68b7b0edd8878bef96c874585f4c7590689f6989c619ce881ec2b4ad2d82"
+        },
+        "sha256": "f354d6926565ae2d57a5a1847975cb437b1a3272417f9a996ab307402c5de12c"
+      },
+      "Ceiling B": {
+        "file": "run-12-ceiling_01.mp4",
+        "zone": [
+          [
+            0.35,
+            0.45
+          ],
+          [
+            0.65,
+            0.45
+          ],
+          [
+            0.65,
+            1
+          ],
+          [
+            0.35,
+            1
+          ]
+        ],
+        "original_hashes": {
+          ".mp4": "28b0538f81fd0274092f55bd52717e68d902bdec340a025f25479820915e4d13",
+          ".jsonl": "1a0c9ed5dcfd2533ec31a68e640595d31fba83d1de43d64cec1e4983d4880315"
+        },
+        "sha256": "3e737eeec3563c83bf48266f896cf0097d7f01b03c53e23665f2033cff9dd57c"
+      }
+    }
+  },
+  {
+    "name": "Dispatch aisle",
+    "run": "36b59ee3d89db63f32b1_07759db658ac227f273c_run_7_seed_75976945",
+    "shard": 13,
+    "source": "https://huggingface.co/datasets/nvidia/PhysicalAI-WorldModel-Synthetic-Warehouse-Operations-Scenes/resolve/d5b88d3abcf659f304a107f4336b71b4e2159133/artifacts/forklift_human_nearmiss/nearmiss-artifacts-00013.tar",
+    "cameras": {
+      "Ceiling A": {
+        "file": "run-13-ceiling_00.mp4",
+        "zone": [
+          [
+            0.38,
+            0.41
+          ],
+          [
+            0.6,
+            0.41
+          ],
+          [
+            0.6,
+            0.58
+          ],
+          [
+            0.38,
+            0.58
+          ]
+        ],
+        "original_hashes": {
+          ".mp4": "d58ce1a50c963c58bd6f38aa8441f883b4aacfcfe40e86d49f2742b68246e75e",
+          ".jsonl": "03ed4e67359b346501cd99f386e4f00836b1591643c570bb3b7e54d56dedce4c"
+        },
+        "sha256": "24332056338764524b22cd8530a1a96edf8e3756c88996a0e088a9db8972845c"
+      },
+      "Ceiling B": {
+        "file": "run-13-ceiling_01.mp4",
+        "zone": [
+          [
+            0.31,
+            0.4
+          ],
+          [
+            0.53,
+            0.4
+          ],
+          [
+            0.53,
+            0.65
+          ],
+          [
+            0.31,
+            0.65
+          ]
+        ],
+        "original_hashes": {
+          ".mp4": "a4d5c1f393752bd55a1c061499e00eb8792a8f9561781d723acced5b22b7f07a",
+          ".jsonl": "2e6dd40ff33c649a3dc6a145e410534a39cba08c22808e7801385cff6e68e030"
+        },
+        "sha256": "1e5ccacbf97bb9a25a90aeb4e1be9951d3f2890fec9cc6146438116c742e5987"
+      }
+    }
+  }
+]

@@ -59,3 +59,14 @@ logs/
 
 # Unsloth
 unsloth_compiled_cache/
+
+# Local recordings, application state and optional inference artifacts
+.swarmgrid/
+models/warehouse/*.pt
+models/warehouse/*.onnx
+training/*.log
+.pytest_cache/
+.ruff_cache/
+*.sqlite*
+runs/
+*.tmp

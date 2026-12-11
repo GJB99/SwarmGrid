@@ -1,0 +1,46 @@
+{
+  "source": "https://huggingface.co/datasets/nvidia/PhysicalAI-WorldModel-Synthetic-Warehouse-Operations-Scenes/resolve/d5b88d3abcf659f304a107f4336b71b4e2159133/artifacts/forklift_human_nearmiss/nearmiss-artifacts-00000.tar",
+  "run": "9b3015a6e784eef73200_001e53453441935632ae_run_1_seed_1288693302",
+  "ranges": {
+    "ceiling_00.jsonl": {
+      "start": 2602278912,
+      "bytes": 2286504,
+      "sha256": "97e6e0c251967bec25fe24c7e55134396b14e64cad46a6b9595008be52f5fbdb"
+    },
+    "ceiling_00.mp4": {
+      "start": 2604566016,
+      "bytes": 16279681,
+      "sha256": "e4795e873dcbdaaa4dc3d42f533052e3c1db62d1d3ef786c2c90dd4d7681330b"
+    },
+    "ceiling_01.jsonl": {
+      "start": 5242566144,
+      "bytes": 2283811,
+      "sha256": "da2841e129a224bfc163e8e9188c47c2ec4bb45d5bb45c5052a3dac5718f7aac"
+    },
+    "ceiling_01.mp4": {
+      "start": 5244850688,
+      "bytes": 17557156,
+      "sha256": "d0d8cd0557c016d0992647e9e2bf6ab4d3b35ad0fcb451e2c4704edd228c64e6"
+    },
+    "eye_00.jsonl": {
+      "start": 15785098240,
+      "bytes": 2286253,
+      "sha256": "1b39d18718ab910c586a1cbc9f2e6a1b800a3ad74bcb7ca72687b41b36cedf50"
+    },
+    "eye_00.mp4": {
+      "start": 15787385344,
+      "bytes": 17327040,
+      "sha256": "92a5832b4c2d8fdc41f659628ba7c3f99db9abccb2c7af80ccfe795ef8f8b78f"
+    },
+    "eye_01.jsonl": {
+      "start": 18422131712,
+      "bytes": 1572079,
+      "sha256": "e00038fe37c24d7d844edd14a2d211a243276776570a79e3eef156a4c02888dc"
+    },
+    "eye_01.mp4": {
+      "start": 18423704576,
+      "bytes": 16643058,
+      "sha256": "19aa27eff31c32204db2a8a3640cc4758f2fd005af9be58ac622d74b53120773"
+    }
+  }
+}

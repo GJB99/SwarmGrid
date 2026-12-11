@@ -1,0 +1,35 @@
+[
+  {
+    "model_sha256": "f1aef6ba7297173d78c456f52b102f3bdf6f2d33d13a5cb9755afab59040c806",
+    "pipeline": "2.0.0-3",
+    "segment_s": 10.0,
+    "views": 2,
+    "hz": 10,
+    "review_candidates": 1,
+    "coverage": 1.0,
+    "segment_to_api_s": 17.073,
+    "start_to_api_s": 27.185
+  },
+  {
+    "model_sha256": "f1aef6ba7297173d78c456f52b102f3bdf6f2d33d13a5cb9755afab59040c806",
+    "pipeline": "2.0.0-3",
+    "segment_s": 10.0,
+    "views": 2,
+    "hz": 10,
+    "review_candidates": 1,
+    "coverage": 1.0,
+    "segment_to_api_s": 8.213,
+    "start_to_api_s": 18.326
+  },
+  {
+    "model_sha256": "f1aef6ba7297173d78c456f52b102f3bdf6f2d33d13a5cb9755afab59040c806",
+    "pipeline": "2.0.0-3",
+    "segment_s": 10.0,
+    "views": 2,
+    "hz": 10,
+    "review_candidates": 1,
+    "coverage": 1.0,
+    "segment_to_api_s": 7.393,
+    "start_to_api_s": 17.49
+  }
+]

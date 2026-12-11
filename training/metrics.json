@@ -1,0 +1,84 @@
+{
+  "run": "9b3015a6e784eef73200_001e53453441935632ae_run_1_seed_1288693302",
+  "sha256": "dff3d171463579e52c6a1f400ffbda70dd888133c3928c06f193e69e69cda20b",
+  "torch": "2.10.0+cu128",
+  "ultralytics": "8.4.24",
+  "cv2": "4.12.0",
+  "gpu": "NVIDIA GeForce RTX 4080 Laptop GPU",
+  "stride": 5,
+  "fp16": true,
+  "confidence": 0.25,
+  "minimum_iou": 0.5,
+  "imgsz": 640,
+  "views": {
+    "ceiling_00": {
+      "person": {
+        "labels": 60,
+        "boxes": 77,
+        "matches": 59
+      },
+      "forklift": {
+        "labels": 60,
+        "boxes": 66,
+        "matches": 60
+      }
+    },
+    "ceiling_01": {
+      "person": {
+        "labels": 60,
+        "boxes": 50,
+        "matches": 50
+      },
+      "forklift": {
+        "labels": 60,
+        "boxes": 59,
+        "matches": 57
+      }
+    },
+    "eye_00": {
+      "person": {
+        "labels": 60,
+        "boxes": 60,
+        "matches": 60
+      },
+      "forklift": {
+        "labels": 60,
+        "boxes": 58,
+        "matches": 57
+      }
+    },
+    "eye_01": {
+      "person": {
+        "labels": 25,
+        "boxes": 2,
+        "matches": 1
+      },
+      "forklift": {
+        "labels": 60,
+        "boxes": 64,
+        "matches": 47
+      }
+    }
+  },
+  "total": {
+    "person": {
+      "matches": 170,
+      "boxes": 189,
+      "labels": 205,
+      "precision": 0.8995,
+      "recall": 0.8293
+    },
+    "forklift": {
+      "matches": 221,
+      "boxes": 247,
+      "labels": 240,
+      "precision": 0.8947,
+      "recall": 0.9208
+    }
+  },
+  "prediction_ms": {
+    "p50": 17.18,
+    "p95": 30.36
+  },
+  "sampled_frames": 240
+}

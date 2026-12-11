@@ -1,19 +1,2 @@
-fastapi
-uvicorn
-opencv-python
-# PyTorch — install with CUDA 12.4 wheel (NOT this file directly), see FOLLOW_ME.md:
-# uv pip install torch torchvision torchaudio --index-url https://download.pytorch.org/whl/cu124
-torch
-torchvision
-torchaudio
-transformers
-accelerate
-bitsandbytes
-pillow
-python-multipart
-python-dotenv
-# Fine-tuning (GPU required)
-# unsloth — install separately after torch, see FOLLOW_ME.md
-trl
-datasets
-roboflow
+# Dashboard, review database and bundled replay. Python 3.11+
+Flask==3.1.3
